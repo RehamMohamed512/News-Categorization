@@ -24,9 +24,8 @@ News-Categorization/
 ├── NewsCategorization.ipynb
 ├── app.py
 ├── requirements.txt
-└── model/
-    ├── news_model.pkl
-    └── tfidf_vectorizer.pkl
+├── news_model.pkl
+└── tfidf_vectorizer.pkl
 ```
 
 ## How to Run
